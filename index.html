@@ -31,6 +31,24 @@
       height: auto;
       object-fit: contain;
     }
+    a.shop {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 112px;
+      min-height: 48px;
+      max-width: 100%;
+      padding: 12px 24px;
+      border-radius: 999px;
+      background: #100f0d;
+      color: #ead1b5;
+      font-size: clamp(16px, 1.6vw, 19px);
+      font-weight: 600;
+      text-align: center;
+      text-decoration: none;
+    }
+    a.shop:hover { text-decoration: underline; }
+    a.shop:focus-visible { outline: 2px solid #100f0d; outline-offset: 4px; }
     a.contact {
       display: inline-block;
       color: inherit;
@@ -54,6 +72,7 @@
 <body>
   <main>
     <img class="logo" src="new-folium-logo-hd.png" alt="New Folium Media">
+    <a class="shop" href="https://shop.newfoliummedia.com/">Shop</a>
     <a class="contact" href="mailto:contact@newfoliummedia.com">contact@newfoliummedia.com</a>
   </main>
 </body>
